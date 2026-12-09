@@ -64,7 +64,6 @@ export default function Compare({ history, selectedIds, onChangeIds }: ComparePr
   const sel = 'w-full rounded-lg border border-white/10 bg-slate-950 px-3 py-2 text-sm outline-none focus:border-indigo-400';
   const metrics = (x: Analysis) => [x.score, x.unique, x.ai, x.bugs.length, x.langs.length];
 
-  // Determine highest overall score among active projects
   const sortedByScore = [...activeProjects].sort((a, b) => b.item.score - a.item.score);
   const top = sortedByScore[0]?.item;
   const runnerUp = sortedByScore[1]?.item;

@@ -1,0 +1,206 @@
+[
+  {
+    "path": ".gitattributes",
+    "size": 494
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE",
+    "size": 1176
+  },
+  {
+    "path": ".github/dependabot.yml",
+    "size": 164
+  },
+  {
+    "path": ".github/workflows/call-docker-build-result.yaml",
+    "size": 2874
+  },
+  {
+    "path": ".github/workflows/call-docker-build-vote.yaml",
+    "size": 2856
+  },
+  {
+    "path": ".github/workflows/call-docker-build-worker.yaml",
+    "size": 2825
+  },
+  {
+    "path": ".gitignore",
+    "size": 53
+  },
+  {
+    "path": ".vscode/launch.json",
+    "size": 532
+  },
+  {
+    "path": "LICENSE",
+    "size": 10758
+  },
+  {
+    "path": "MAINTAINERS",
+    "size": 288
+  },
+  {
+    "path": "README.md",
+    "size": 2472
+  },
+  {
+    "path": "architecture.excalidraw.png",
+    "size": 151461
+  },
+  {
+    "path": "docker-compose.images.yml",
+    "size": 1346
+  },
+  {
+    "path": "docker-compose.yml",
+    "size": 1946
+  },
+  {
+    "path": "docker-stack.yml",
+    "size": 982
+  },
+  {
+    "path": "healthchecks/postgres.sh",
+    "size": 465
+  },
+  {
+    "path": "healthchecks/redis.sh",
+    "size": 159
+  },
+  {
+    "path": "k8s-specifications/db-deployment.yaml",
+    "size": 634
+  },
+  {
+    "path": "k8s-specifications/db-service.yaml",
+    "size": 191
+  },
+  {
+    "path": "k8s-specifications/redis-deployment.yaml",
+    "size": 492
+  },
+  {
+    "path": "k8s-specifications/redis-service.yaml",
+    "size": 203
+  },
+  {
+    "path": "k8s-specifications/result-deployment.yaml",
+    "size": 383
+  },
+  {
+    "path": "k8s-specifications/result-service.yaml",
+    "size": 221
+  },
+  {
+    "path": "k8s-specifications/vote-deployment.yaml",
+    "size": 369
+  },
+  {
+    "path": "k8s-specifications/vote-service.yaml",
+    "size": 216
+  },
+  {
+    "path": "k8s-specifications/worker-deployment.yaml",
+    "size": 317
+  },
+  {
+    "path": "result/.dockerignore",
+    "size": 14
+  },
+  {
+    "path": "result/Dockerfile",
+    "size": 486
+  },
+  {
+    "path": "result/docker-compose.test.yml",
+    "size": 852
+  },
+  {
+    "path": "result/package-lock.json",
+    "size": 68438
+  },
+  {
+    "path": "result/package.json",
+    "size": 414
+  },
+  {
+    "path": "result/server.js",
+    "size": 1820
+  },
+  {
+    "path": "result/tests/Dockerfile",
+    "size": 247
+  },
+  {
+    "path": "result/tests/render.js",
+    "size": 295
+  },
+  {
+    "path": "result/tests/tests.sh",
+    "size": 432
+  },
+  {
+    "path": "result/views/angular.min.js",
+    "size": 151183
+  },
+  {
+    "path": "result/views/app.js",
+    "size": 1140
+  },
+  {
+    "path": "result/views/index.html",
+    "size": 1416
+  },
+  {
+    "path": "result/views/socket.io.js",
+    "size": 49690
+  },
+  {
+    "path": "result/views/stylesheets/style.css",
+    "size": 1751
+  },
+  {
+    "path": "seed-data/Dockerfile",
+    "size": 312
+  },
+  {
+    "path": "seed-data/generate-votes.sh",
+    "size": 304
+  },
+  {
+    "path": "seed-data/make-data.py",
+    "size": 345
+  },
+  {
+    "path": "vote/Dockerfile",
+    "size": 1045
+  },
+  {
+    "path": "vote/app.py",
+    "size": 1346
+  },
+  {
+    "path": "vote/requirements.txt",
+    "size": 21
+  },
+  {
+    "path": "vote/static/stylesheets/style.css",
+    "size": 1906
+  },
+  {
+    "path": "vote/templates/index.html",
+    "size": 1811
+  },
+  {
+    "path": "worker/Dockerfile",
+    "size": 1061
+  },
+  {
+    "path": "worker/Program.cs",
+    "size": 5555
+  },
+  {
+    "path": "worker/Worker.csproj",
+    "size": 389
+  }
+]
